@@ -1,16 +1,34 @@
-## Hi there 👋
+# 张俊杰 · 720zjj
 
-<!--
-**720zjj/720zjj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+计算机科学与技术专业本科在读（2027 届）｜关注 **AI 应用、Agent 与 RAG 知识库** 的落地开发。
 
-Here are some ideas to get you started:
+目前正在寻找 AI 应用 / Agent 相关实习机会，希望参与真实业务场景中的智能问答、流程自动化与工程化交付。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 代表项目
+
+### [AIOps 网络配置变更智能分析平台](https://github.com/720zjj/Aiops)
+
+面向网络运维配置变更的智能分析平台：将自然语言需求转为可执行的变更流程，并结合 CMDB 与拓扑数据完成风险分析和闭环处理。
+
+- 基于 ReAct 思路设计多轮 Agent 调用流程，支持意图识别、工具调用、结果汇总与人工审批。
+- 集成 CMDB、拓扑关系与设备告警等信息，辅助定位受影响设备和链路风险。
+- 后端使用 FastAPI，前端使用 Vue 3、TypeScript 与 ECharts；已补充自动化测试和 GitHub Actions 持续集成验证。
+
+### [智能硬件产品知识库问答系统](https://github.com/720zjj/Xf-RAG)
+
+面向智能硬件产品文档的 RAG 问答系统，帮助用户基于说明书和知识文档快速定位产品信息。
+
+- 支持文档解析、分块、向量检索与大模型生成的完整问答链路。
+- 采用混合检索、重排序与引用来源展示，提升回答的相关性与可追溯性。
+- 提供 Web 问答界面，并覆盖项目构建与核心逻辑的自动化验证。
+
+## 技术方向
+
+`Python` · `FastAPI` · `Vue 3` · `TypeScript` · `Agent` · `RAG` · `LangChain` · `LangGraph` · `Git` · `Docker`
+
+## 代码与实践
+
+- 项目以可运行、可验证为目标，README 中提供启动和验证说明。
+- 两个代表项目均已接入 GitHub Actions；欢迎查看代码、提交记录和 CI 结果。
+
+> 正在持续完善 AI 应用项目的工程化能力，包括评测、可观测性与更稳定的检索问答体验。
